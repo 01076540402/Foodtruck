@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://01076540402.github.io/Foodtruck/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://01076540402.github.io/Foodtruck/assets/img/hero.jpg</image:loc>
+      <image:title>루리컴퍼니 푸드트럭 현장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://01076540402.github.io/Foodtruck/assets/img/og.jpg</image:loc>
+      <image:title>루리컴퍼니 푸드트럭</image:title>
+    </image:image>
+  </url>
+</urlset>
