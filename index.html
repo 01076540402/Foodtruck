@@ -197,6 +197,7 @@
         <li><a href="#process">진행안내</a></li>
         <li><a href="#gallery">갤러리</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#board">자유게시판</a></li>
       </ul>
       <div class="nav-cta">
         <a class="btn btn-primary btn-sm" href="tel:01076540402">전화 상담</a>
@@ -594,6 +595,84 @@
     </div>
   </section>
 
+  <!-- 자유게시판 -->
+  <section class="section section-board" id="board" aria-labelledby="boardTitle">
+    <div class="wrap board-wrap">
+      <header class="board-head">
+        <p class="eyebrow reveal">BOARD</p>
+        <h2 class="reveal" id="boardTitle">자유게시판</h2>
+        <p class="section-desc reveal">행사 후기, 궁금한 점, 루리컴퍼니에 바라는 점을 자유롭게 남겨 주세요. 남겨 주신 글은 확인 후 답변드리며, 직접 쓰신 글은 등록할 때 정한 비밀번호로 삭제하실 수 있습니다.</p>
+
+        <div class="board-filter reveal" role="group" aria-label="게시글 분류 필터">
+          <button type="button" class="board-filter-btn is-active" data-filter="전체" aria-pressed="true">전체</button>
+          <button type="button" class="board-filter-btn" data-filter="문의" aria-pressed="false">문의</button>
+          <button type="button" class="board-filter-btn" data-filter="후기" aria-pressed="false">후기</button>
+          <button type="button" class="board-filter-btn" data-filter="자유" aria-pressed="false">자유</button>
+        </div>
+
+        <button type="button" class="btn btn-primary board-write-toggle reveal" id="boardWriteToggle" aria-expanded="false" aria-controls="boardWritePanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M13 6l4 4"/></svg>
+          글쓰기
+        </button>
+      </header>
+
+      <div class="board-main">
+        <!-- 글쓰기 폼 -->
+        <div class="board-write-panel" id="boardWritePanel" hidden>
+          <form id="boardForm" class="board-form" novalidate>
+            <div class="board-form-head">
+              <h3>새 글 작성</h3>
+              <button type="button" class="board-form-close" id="boardFormClose" aria-label="글쓰기 닫기">✕</button>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="b-category">분류</label>
+                <select id="b-category" name="category">
+                  <option value="문의">문의</option>
+                  <option value="후기">후기</option>
+                  <option value="자유" selected>자유</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="b-author">작성자 <span class="board-optional">미입력 시 익명</span></label>
+                <input id="b-author" name="author" type="text" maxlength="20" autocomplete="name" placeholder="예: 홍길동">
+              </div>
+            </div>
+            <div class="field">
+              <label for="b-title">제목 <span>*</span></label>
+              <input id="b-title" name="title" type="text" maxlength="100" required placeholder="제목을 입력해 주세요">
+            </div>
+            <div class="field">
+              <label for="b-content">내용 <span>*</span></label>
+              <textarea id="b-content" name="content" rows="5" maxlength="2000" required placeholder="내용을 입력해 주세요"></textarea>
+            </div>
+            <div class="field">
+              <label for="b-pin">삭제용 비밀번호 <span>*</span></label>
+              <input id="b-pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" maxlength="8" autocomplete="off" required placeholder="숫자 4~8자리">
+              <p class="field-hint">글을 직접 삭제할 때 필요합니다. 기억하기 쉬운 숫자 4~8자리로 정해 주세요.</p>
+            </div>
+            <div class="board-form-actions">
+              <button type="submit" class="btn btn-primary" id="boardSubmitBtn">등록하기</button>
+              <button type="button" class="btn btn-ghost" id="boardCancelBtn">취소</button>
+            </div>
+            <p class="board-feedback" id="boardFormFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="board-toolbar">
+          <p class="board-count" id="boardCount" aria-live="polite"></p>
+          <button type="button" class="board-refresh" id="boardRefresh" aria-label="게시글 목록 새로고침">새로고침</button>
+        </div>
+
+        <div class="board-list" id="boardList" aria-live="polite">
+          <p class="board-state">게시글을 불러오는 중…</p>
+        </div>
+
+        <nav class="board-pagination" id="boardPagination" aria-label="게시글 페이지"></nav>
+      </div>
+    </div>
+  </section>
+
   <!-- 문의 -->
   <section class="section section-contact" id="contact">
     <div class="wrap contact-grid">
@@ -684,6 +763,7 @@
           <li><a href="#services">서비스 분야</a></li>
           <li><a href="#menu">대표 메뉴</a></li>
           <li><a href="#process">진행 안내</a></li>
+          <li><a href="#board">자유게시판</a></li>
         </ul>
       </div>
       <div>
